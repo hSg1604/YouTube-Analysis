@@ -126,5 +126,3 @@ This project demonstrates how Power BI can be used to build a multi-page, intera
 **Project:** YouTube Analysis  
 **File:** `YouTube Analysis.pbix`  
 **Tool:** Microsoft Power BI Desktop
-
-# YouTube-Analysis
